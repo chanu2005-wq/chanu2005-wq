@@ -1,16 +1,13 @@
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=chanu2005-wq&theme=sunset&avatar=https%3A%2F%2Fgithub.com%2Fchanu2005-wq.png" alt="Chanukya Chandra hero visual" />
-</p>
-
-<h2 align="center">Hi, I'm Chanukya 👋</h2>
-
-<p align="center">
-  <b>Generative AI &amp; Full-Stack Developer</b><br/>
-  <sub>Learning agentic AI and building real projects, one commit at a time.</sub>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=E07A5F&height=200&section=header&text=Chanukya%20Chandra&fontSize=44&fontColor=F4F1DE&fontAlignY=38&desc=Generative%20AI%20%26%20Full-Stack%20Developer&descSize=18&descAlignY=58&animation=fadeIn" alt="Chanukya Chandra header" />
 </p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=E07A5F&center=true&vCenter=true&width=560&lines=Turning+ideas+into+working+products;Exploring+Generative+AI+%26+Agentic+AI;Open+to+collaborating+with+builders" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <sub>Learning agentic AI and building real projects, one commit at a time.</sub>
 </p>
 
 <p align="center">
@@ -36,10 +33,6 @@
 <summary><b>📌 Things I've built</b></summary>
 <br/>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=chanu2005-wq&theme=sunset&avatar=https%3A%2F%2Fgithub.com%2Fchanu2005-wq.png" alt="Chanukya projects visual" />
-</p>
-
 | 🤖 Machine Learning | 🌐 Web & JavaScript |
 |---|---|
 | [**fake_news_classifier**](https://github.com/chanu2005-wq/fake_news_classifier)<br/>Tells real news from fake | [**netflix-clone**](https://github.com/chanu2005-wq/netflix-clone)<br/>A Netflix-style front end |
@@ -53,7 +46,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=chanu2005-wq&theme=sunset&avatar=https%3A%2F%2Fgithub.com%2Fchanu2005-wq.png" alt="Chanukya stack visual" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,git,github,vscode&theme=light" alt="Tech stack" />
 </p>
 
 </details>
@@ -63,7 +56,12 @@
 <br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=chanu2005-wq&theme=sunset&avatar=https%3A%2F%2Fgithub.com%2Fchanu2005-wq.png" alt="Chanukya stats visual" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=chanu2005-wq&show_icons=true&hide_border=true&title_color=E07A5F&text_color=3D405B&icon_color=81B29A&bg_color=F4F1DE" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chanu2005-wq&layout=compact&hide_border=true&title_color=E07A5F&text_color=3D405B&bg_color=F4F1DE" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=chanu2005-wq&hide_border=true&background=F4F1DE&ring=E07A5F&fire=F2A65A&currStreakNum=3D405B&currStreakLabel=E07A5F&sideNums=3D405B&sideLabels=3D405B&dates=3D405B" alt="GitHub streak" />
 </p>
 
 </details>
@@ -73,7 +71,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=chanu2005-wq&theme=sunset" alt="Chanukya contribution activity" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chanu2005-wq&bg_color=F4F1DE&color=E07A5F&line=E07A5F&point=3D405B&area=true&hide_border=true" alt="Contribution activity" />
 </p>
 
 </details>
@@ -104,9 +102,12 @@ Needs a React Bits Pro license key and the `@reactbits-starter` registry set up 
 I'm happy to hear from developers, AI/ML engineers and anyone building something interesting. If you're working on a real-world project, I'd love to learn from you and help where I can.
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=chanu2005-wq&theme=sunset&avatar=https%3A%2F%2Fgithub.com%2Fchanu2005-wq.png" alt="Chanukya social visual" />
+  <a href="https://github.com/chanu2005-wq"><img src="https://img.shields.io/badge/Follow%20on%20GitHub-E07A5F?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
+  <a href="https://linkedin.com/in/your-id"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-81B29A?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 </p>
 
 </details>
 
-<p align="center"><sub>Made with ☕ and curiosity · Everything hub generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=E07A5F&height=100&section=footer" width="100%" alt="Footer" />
+
+<p align="center"><sub>Made with ☕ and curiosity</sub></p>

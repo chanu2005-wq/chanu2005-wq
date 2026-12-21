@@ -103,8 +103,8 @@ I build things that sit between **AI** and the **web**: machine learning models 
 I'm happy to hear from developers, AI/ML engineers and anyone building something interesting. If you're working on a real-world project, I'd love to learn from you and help where I can.
 
 <p align="center">
-  <a href="https://linkedin.com/in/your-id"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-B00000?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-  <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Send%20an%20email-FF1E1E?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
+  <a href="https://linkedin.com/in/chanukya-chandra-chilukuri/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-B00000?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:chandrachanukya924@gmail.com"><img src="https://img.shields.io/badge/Send%20an%20email-FF1E1E?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=E10600&height=100&section=footer" width="100%" alt="" />

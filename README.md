@@ -10,8 +10,8 @@
 
 <p align="center">
   <a href="https://github.com/chanu2005-wq"><img src="https://img.shields.io/badge/GitHub-E10600?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://linkedin.com/in/your-id"><img src="https://img.shields.io/badge/LinkedIn-B00000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-FF1E1E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/chanukya-chandra-chilukuri/"><img src="https://img.shields.io/badge/LinkedIn-B00000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:chandrachanukya924@gmail.com"><img src="https://img.shields.io/badge/Email-FF1E1E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=chanu2005-wq&label=Profile+views&color=E10600&style=for-the-badge" alt="Profile views" />
 </p>
 
